@@ -17,6 +17,10 @@ Building `perch` will require loosening constraints:
 
 - Workerd stores into a `--data-dir`. So, instead of trying to put everything into a single file we will use a directory for now. Perhaps the easy answer is `perch save` to generate a [SQLite Archive File]( https://www.sqlite.org/sqlar.html).
 
+## Research Tasks
+
+- 
+
 ## Developer Documentation
 
 - The runtime is [workerd](https://workerd.dev). `workerd` enables portability between local and cloud.
