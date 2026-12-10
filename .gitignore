@@ -1,0 +1,15 @@
+target/
+*.perch
+*.perch-wal
+*.perch-shm
+*.perch-journal
+*.preview
+*.preview-wal
+*.preview-shm
+node_modules/
+.wrangler/
+dist/
+
+# The browser runner ships one example object.
+!web/public/examples/*.perch
+.astro/
